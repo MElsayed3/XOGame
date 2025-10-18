@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Document</title>
+    <style>
+        .trying{
+            padding: 10px 0;
+            background-color: red;
+            font-size: 25px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+    <div class="form">
+        <h1>hello world</h1>
+        <button>click me to add another div</button>
+    </div>
+
+    <script src="JS/JQuery.js"></script>
+    <script src="JS/tryingJS.js"></script>
+    <script>
+        $(function(){
+
+            // function addingAnotherDiv(){
+            //     $(".form").after("<div class='table'></div>");
+            //     $(".table").html("<div class='trying'>TRYING</div>");
+            // }
+            // $("button").click(function(){
+            //     addingAnotherDiv();
+            // })
+
+            // $(document).on("click", ".trying", function(){
+            //     alert("S")
+            // })
+            // $(".trying").click(function(){
+            //     console.log("trying is clicked");
+            // })
+
+            var i, j;
+            loop1:
+            for (let i = 0; i < 3; i++) {
+                loop2:
+                for (let j = 0; j < 3; j++) {
+                    console.log(i+"  "+j);
+                    if(i==1){
+                        break loop1;
+                    }
+                }
+                
+            }
+
+        })
+    </script>
+</body>
+</html>

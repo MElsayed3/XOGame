@@ -1,0 +1,56 @@
+@font-face{
+    src: url(../Font/AbrilFatface-Regular.ttf);
+    font-family: AbrilFatFace;
+}
+
+.spFont{
+    font-family: AbrilFatFace;
+}
+.container .row h1.text-center{
+    width: 50%;
+    margin: 10px auto 0;
+    padding: 10px 0;
+    border-radius: 5px;
+    background-color: rgb(107, 107, 107);
+    color: rgb(0, 255, 255);
+}
+.table-wrapper{
+    height: 100vh;
+    /* display: flex; */
+    align-items: center;
+}
+.table-wrapper .container{
+    width: 500px;
+}
+.table-wrapper .container .info{
+    text-transform: capitalize;
+}
+.table-wrapper .container .overlay-wrapper{
+    height: 60px;
+    width: 100%;
+    cursor: pointer;
+    padding: 5px;
+    position: relative;
+    overflow: hidden;
+}
+.table-wrapper .container .overlay{
+    height: 100%;
+    width: 100%;
+    position: absolute;
+    background-color: rgb(255, 255, 255);
+    top: 0;
+    left: 0;
+}
+.table-wrapper .container .col-4{
+    padding: 0;
+}
+.table-wrapper .container .border{
+    border-width: 2px !important;
+    border-color: rgb(122, 122, 122) !important;
+}
+.table-wrapper .container .border:hover{
+    border-color: rgb(32, 32, 32) !important;
+}
+.table-wrapper{
+    overflow-x: hidden;
+}

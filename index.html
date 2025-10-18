@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <link rel="stylesheet" href="Animate/Animate.css">
+    <link rel="stylesheet" href="bootstrap-4.3.1-dist/css/bootstrap.css">
+    <link rel="stylesheet" href="CSS/style.css">
+    <style>
+        .pointer {
+            cursor: pointer;
+        }
+
+        .padding {
+            padding: 10px;
+        }
+        .sign:hover {
+            background-color: rgb(180, 180, 180);
+        }
+        .dark-background{
+            background-color: rgb(180, 180, 180);
+        }
+    </style>
+    <title>XO Game</title>
+</head>
+
+<body>
+    <div class="form">
+        <div class="container">
+            <div class="row">
+                <div class="col-12">
+                    <h1 class="text-center animated swing">XO Game</h1>
+                </div>
+                <div class="col-12 mt-5">
+                    <div class="d-flex justify-content-center">
+                        <div class="row text-center">
+                            <div class="col-12">
+                                <h2>Enter your Name</h2>
+                            </div>
+                            <div class="col-12 mt-3">
+                                <input type="text" id="nameTxt" class="animated">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 text-center mt-5">
+                    <h2>Choose your sign</h2>
+                    <div class="row mt-3">
+                        <div class="col signs animated">
+                            <span class="h3 pointer padding rounded sign" id="xSign">X</span>
+                        </div>
+                        <div class="col signs animated">
+                            <span class="h3 pointer padding rounded sign" id="oSign">O</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 text-center mt-5">
+                    <div class="row">
+                        <div class="col colors animated">
+                            <h2>Choose your color</h2>
+                            <div class="mt-3">
+                                <input type="color" class="pointer" id="userColor">
+                            </div>
+
+                        </div>
+                        <div class="col colors animated">
+                            <h2>Choose computer's color</h2>
+                            <div class="mt-3">
+                                <input type="color" class="pointer" id="computerColor">
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 mt-5">
+                    <div class="d-flex justify-content-center">
+                        <div class="btn btn-success pointer" id="startBtn">Start</div>
+                    </div>
+                    <div id="alert_msg" class="d-none text-center text-danger">
+                        Please fill in all fields first
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="JS/JQuery.js"></script>
+    <script src="JS/userClass.js"></script>
+    <script src="JS/computerClass.js"></script>
+    <script src="JS/plugin.js"></script>
+    <!-- <script src="JS/personClass.js"></script>
+    <script>
+        let p = new person("mohamed", "some");
+        console.log("first calling "+p.personName+" "+p.personColor);
+        p.personName = "";
+        console.log("second calling"+ p.personName);
+    </script> -->
+</body>
+
+</html>
